@@ -546,6 +546,9 @@ export default function Landing() {
                 Carllo Andre Bonifaz Leon · LinkedIn
               </a>
               <span>{translate("Cofundador y desarrollador de SheepLink")}</span>
+              <a href="https://pe.linkedin.com/in/lucassantillana">
+                Lucas Raul Santillan Arevalo · LinkedIn
+              </a>
             </div>
           </div>
           <div className="landing-footer-bottom">
