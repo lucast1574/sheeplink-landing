@@ -22,6 +22,7 @@ export function structuredData(path: string) {
       name: "SheepLink",
       url: SITE_URL + "/",
       sameAs: OFFICIAL_PROFILES,
+      founder: { "@id": SITE_URL + "/#carllo-andre-bonifaz-leon" },
       logo: {
         "@type": "ImageObject",
         url: SITE_URL + "/brand/sheeplink-mark-green.png",
@@ -69,6 +70,14 @@ export function structuredData(path: string) {
       },
     },
   ];
+  graph.push({
+    "@type": "Person",
+    "@id": SITE_URL + "/#carllo-andre-bonifaz-leon",
+    name: "Carllo Andre Bonifaz Leon",
+    jobTitle: translate("Cofundador y desarrollador de SheepLink"),
+    sameAs: ["https://www.linkedin.com/in/carllo-andre-bonifaz-leon-a50759326/"],
+    worksFor: { "@id": SITE_URL + "/#organization" },
+  });
   if (path === "/")
     graph.push({
       "@type": "WebApplication",
