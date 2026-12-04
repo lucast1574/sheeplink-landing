@@ -549,6 +549,7 @@ export default function Landing() {
               <a href="https://pe.linkedin.com/in/lucassantillana">
                 Lucas Raul Santillan Arevalo · LinkedIn
               </a>
+              <span>{translate("Cofundador de SheepLink")}</span>
             </div>
           </div>
           <div className="landing-footer-bottom">

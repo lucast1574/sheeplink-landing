@@ -417,6 +417,7 @@ export default {
   "Qué es SheepLink": "Qué es SheepLink",
   "Blog para iglesias": "Blog para iglesias",
   "Contacto por correo": "Contacto por correo",
+  "Cofundador de SheepLink": "Cofundador de SheepLink",
   "Cofundador y desarrollador de SheepLink": "Cofundador y desarrollador de SheepLink",
   "© 2026 SHEEPLINK": "© 2026 SHEEPLINK",
   "Células y asistencia": "Células y asistencia",
