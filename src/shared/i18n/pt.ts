@@ -444,6 +444,7 @@ export default {
   "Qué es SheepLink": "O que é SheepLink",
   "Blog para iglesias": "Blog para igrejas",
   "Contacto por correo": "Contato por e-mail",
+  "Cofundador y desarrollador de SheepLink": "Cofundador e desenvolvedor do SheepLink",
   "© 2026 SHEEPLINK": "© 2026 SHEEPLINK",
   "Células y asistencia": "Células e presença",
   "Organiza integrantes, zonas y células en una estructura compartida. El líder de célula registra la asistencia de cada encuentro y el líder de zona revisa los grupos que acompaña. Así, la información de las reuniones queda vinculada a cada comunidad.":

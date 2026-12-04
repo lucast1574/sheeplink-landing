@@ -538,10 +538,15 @@ export default function Landing() {
               <a href={localizedPath("/blog")}>
                 {translate("Blog para iglesias")}
               </a>
-              <a href={localizedPath(`mailto:${CONTACT_EMAIL}`)}>
-                {translate("Contacto por correo")}
-              </a>
             </nav>
+            <div className="landing-footer-contact">
+              <strong>{translate("Contacto por correo")}</strong>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+              <a href="https://www.linkedin.com/in/carllo-andre-bonifaz-leon-a50759326/">
+                Carllo Andre Bonifaz Leon · LinkedIn
+              </a>
+              <span>{translate("Cofundador y desarrollador de SheepLink")}</span>
+            </div>
           </div>
           <div className="landing-footer-bottom">
             <span>{translate("© 2026 SHEEPLINK")}</span>
