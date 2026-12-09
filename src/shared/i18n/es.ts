@@ -416,7 +416,7 @@ export default {
   "Devocionales públicos": "Devocionales públicos",
   "Qué es SheepLink": "Qué es SheepLink",
   "Blog para iglesias": "Blog para iglesias",
-  "Contacto por correo": "Contacto por correo",
+  "Contacto por LinkedIn": "Contacto por LinkedIn",
   "Cofundador de SheepLink": "Cofundador de SheepLink",
   "Cofundador y desarrollador de SheepLink": "Cofundador y desarrollador de SheepLink",
   "© 2026 SHEEPLINK": "© 2026 SHEEPLINK",

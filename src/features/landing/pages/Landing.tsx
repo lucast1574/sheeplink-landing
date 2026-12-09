@@ -18,7 +18,6 @@ import { PricingSection } from "../components/PricingSection";
 import { MarketingButton } from "../components/MarketingButton";
 import { MobileAppSection } from "../components/MobileAppSection";
 import {
-  CONTACT_EMAIL,
   FAQ,
   MIGRATION_COPY,
   EXPORTS_COPY,
@@ -540,16 +539,15 @@ export default function Landing() {
               </a>
             </nav>
             <div className="landing-footer-contact">
-              <strong>{translate("Contacto por correo")}</strong>
-              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-              <a href="https://www.linkedin.com/in/carllo-andre-bonifaz-leon-a50759326/">
-                Carllo Andre Bonifaz Leon · LinkedIn
-              </a>
-              <span>{translate("Cofundador y desarrollador de SheepLink")}</span>
+              <strong>{translate("Contacto por LinkedIn")}</strong>
               <a href="https://pe.linkedin.com/in/lucassantillana">
                 Lucas Raul Santillan Arevalo · LinkedIn
               </a>
               <span>{translate("Cofundador de SheepLink")}</span>
+              <a href="https://www.linkedin.com/in/carllo-andre-bonifaz-leon-a50759326/">
+                Carllo Andre Bonifaz Leon · LinkedIn
+              </a>
+              <span>{translate("Cofundador y desarrollador de SheepLink")}</span>
             </div>
           </div>
           <div className="landing-footer-bottom">
